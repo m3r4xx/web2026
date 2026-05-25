@@ -1,0 +1,268 @@
+.form-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.form-main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+    background-color: #CED3CA;
+}
+
+.form-container {
+    max-width: 700px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.form-container h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.registration-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.form-group {
+    border: 1px solid #e0e0e0;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.form-group legend {
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 0 0.75rem;
+    width: auto;
+}
+
+.form-row {
+    margin-bottom: 1.25rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.required {
+    color: #e74c3c;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row input[type="password"],
+.form-row input[type="date"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+}
+
+.form-row input:focus {
+    outline: none;
+    border-color: #1a1a1a;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: normal;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.radio-label input {
+    width: auto;
+    margin: 0;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-reset,
+.btn-submit {
+    flex: 1;
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.btn-reset {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.btn-reset:hover {
+    background-color: #e0e0e0;
+}
+
+.btn-submit {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.btn-submit:hover {
+    background-color: #333;
+}
+
+.form-footer-text {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.form-footer-text a {
+    color: #1a1a1a;
+    text-decoration: underline;
+}
+
+.form-footer {
+    background-color: #f8f8f8;
+    padding: 2rem 1rem;
+    margin-top: auto;
+}
+
+.form-footer .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.form-footer .footer-links-wrapper {
+    display: flex;
+    gap: 4rem;
+    flex-wrap: wrap;
+}
+
+.form-footer .footer-links-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-footer .footer-links-column a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.form-footer .footer-links-column a:hover {
+    text-decoration: underline;
+}
+
+.form-footer .footer-right {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.form-footer .footer-text {
+    text-align: right;
+}
+
+.form-footer .footer-copyright {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.form-footer .footer-permission {
+    font-size: 0.75rem;
+    color: #666;
+}
+
+.form-footer .footer-logo img {
+    width: 60px;
+    height: auto;
+}
+
+.form-footer .social-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e0e0e0;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-footer .social-icons img {
+    width: 24px;
+    height: 24px;
+}
+
+@media (max-width: 768px) {
+    .form-container {
+        padding: 1.5rem;
+    }
+    
+    .form-group {
+        padding: 1rem;
+    }
+    
+    .radio-group {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: flex-start;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .form-footer .footer-container {
+        flex-direction: column;
+    }
+    
+    .form-footer .footer-text {
+        text-align: left;
+    }
+    
+    .form-footer .social-icons {
+        justify-content: center;
+    }
+}

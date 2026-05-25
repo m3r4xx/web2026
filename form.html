@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ugmonk - Регистрация</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/form.css">
+</head>
+<body class="form-page">
+    <header>
+        <div class="header-left">
+            <h1>UGMONK</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Men</a></li>
+                    <li><a href="index.html">Women</a></li>
+                    <li><a href="index.html">Objects</a></li>
+                    <li><a href="index.html">Analog</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <nav class="secondary-nav">
+                <ul>
+                    <li><a href="index.html">Journal</a></li>
+                    <li><a href="index.html">Search</a></li>
+                    <li><a href="form.html">Login</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <img src="img/корзина.svg" alt="Shop">
+            </div>
+        </div>
+    </header>
+
+    <main class="form-main">
+        <div class="form-container">
+            <h2>Регистрация нового пользователя</h2>
+
+            <form action="#" method="post" class="registration-form">
+                <fieldset class="form-group">
+                    <legend>Личная информация</legend>
+
+                    <div class="form-row">
+                        <label for="fullname">Имя и фамилия <span class="required">*</span></label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Иван Иванов" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="birthdate">Дата рождения</label>
+                        <input type="date" id="birthdate" name="birthdate">
+                    </div>
+
+                    <div class="form-row">
+                        <label>Пол</label>
+                        <div class="radio-group">
+                            <label class="radio-label"><input type="radio" name="gender" value="male"> Мужской</label>
+                            <label class="radio-label"><input type="radio" name="gender" value="female"> Женский</label>
+                            <label class="radio-label"><input type="radio" name="gender" value="other"> Другой</label>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="password">Пароль <span class="required">*</span></label>
+                        <input type="password" id="password" name="password" placeholder="Минимум 6 символов" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="confirm-password">Подтверждение пароля <span class="required">*</span></label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Повторите пароль" required>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend>Контактные данные</legend>
+
+                    <div class="form-row">
+                        <label for="email">Email <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99">
+                    </div>
+
+                    <div class="form-row">
+                        <label>Удобное время для связи</label>
+                        <div class="radio-group">
+                            <label class="radio-label"><input type="radio" name="contact-time" value="morning"> Утро (8:00–12:00)</label>
+                            <label class="radio-label"><input type="radio" name="contact-time" value="day"> День (12:00–18:00)</label>
+                            <label class="radio-label"><input type="radio" name="contact-time" value="evening"> Вечер (18:00–22:00)</label>
+                            <label class="radio-label"><input type="radio" name="contact-time" value="night"> Ночь (22:00–8:00)</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="reset" class="btn-reset">Очистить</button>
+                    <button type="submit" class="btn-submit">Зарегистрироваться →</button>
+                </div>
+
+                <p class="form-footer-text">Уже есть аккаунт? <a href="demo.html">Войти</a></p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="form-footer">
+        <div class="footer-container">
+            <div class="footer-links-wrapper">
+                <div class="footer-links-column">
+                    <a href="#">Customer Service</a>
+                    <a href="#">Help/FAQ</a>
+                    <a href="#">Returns & Exchanges</a>
+                    <a href="#">Sizing</a>
+                    <a href="#">Gift Cards</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <div class="footer-links-column">
+                    <a href="#">About</a>
+                    <a href="#">Our Story</a>
+                    <a href="#">Shop</a>
+                    <a href="#">Journal</a>
+                    <a href="#">About Our Tees</a>
+                    <a href="#">Reviews</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="footer-text">
+                    <p class="footer-copyright">Ugmonk 2021</p>
+                    <p class="footer-permission">All images and content may not be used without permission</p>
+                </div>
+                <div class="footer-logo">
+                    <img src="img/марка.svg" alt="Logo">
+                </div>
+            </div>
+        </div>
+        <div class="social-icons">
+            <img src="img/инст.svg" alt="Inst">
+            <img src="img/твит.svg" alt="Twitter">
+            <img src="img/фейсбук.svg" alt="Facebook">
+        </div>
+    </footer>
+
+</body>
+</html>
